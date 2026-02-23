@@ -1,6 +1,14 @@
-# 💫 About Me:
-👋 Hi, I'm MouctarAbd<br>🎓 Final-year Computer Science student (Software Development)  <br>💡 Passionate about Backend Engineering, System Design & AI  <br><br>🔭 I’m currently working on:<br>- Scalable web applications  <br>- Backend systems with clean architecture  <br>- Real-world business solutions for emerging markets  <br><br>🤝 I’m looking to collaborate on:<br>- Backend projects (Node.js / .NET / Java)  <br>- AI-powered applications  <br>- Innovative startup ideas  <br><br>🛠️ I’m looking for help with:<br>- Advanced System Design  <br>- Cloud Architecture (AWS / Azure)  <br>- Production-level DevOps  <br><br>🌱 I’m currently learning:<br>- Advanced Backend Development  <br>- Databases optimization  <br>- Machine Learning fundamentals  <br><br>💬 Ask me about:<br>- Backend development  <br>- Web applications architecture  <br>- Building tech solutions in African markets  <br><br>⚡ Fun fact:<br>I love turning real business problems into scalable digital solutions 🚀
+# 💫 About Me
 
+👋 Hi, I'm MouctarAbd  
+🎓 Final-year Computer Science student (Software Development)  
+💡 Backend-focused developer passionate about System Design & AI  
+
+🔭 Building scalable web applications & clean backend architectures  
+🤝 Open to collaboration on Backend and AI-driven projects  
+🌱 Currently deepening my knowledge in Backend, Databases & Machine Learning  
+
+⚡ I enjoy transforming real-world business problems into scalable digital solutions.
 
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/@mouctarAbd1) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/@m.mouctar123) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/@mouctarAbd1) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/@mouctarAbd1) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@mouctarAbd1) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@mouctar123) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Mouctaradi@gmail.com) 
@@ -14,9 +22,6 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=MouctarAbd&icon=0&color=0)](https://visitcount.itsvg.in)
-
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/@mouctarAbd) 
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
